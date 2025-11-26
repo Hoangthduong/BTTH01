@@ -1,0 +1,20 @@
+Đâu là câu SAI về ngôn ngữ Java?
+A. Ngôn ngữ Java có phân biệt chữ hoa – chữ thường 
+B. Java là ngôn ngữ lập trình hướng đối tượng 
+C. Dấu chấm phẩy được sử dụng để kết thúc lệnh trong java 
+D. Chương trình viết bằng Java chỉ có thể chạy trên hệ điều hành win 
+ANSWER: C
+
+Đâu không phải là một kiểu dữ liệu nguyên thủy trong Java?
+A. double
+B. int 
+C. long 
+D. long float 
+ANSWER: B
+
+Trong Câu lệnh sau: public static void main(String[] agrs) thì phần tử agrs[0] chứa giá trị gì?
+A. Tên của chương trình 
+B. Số lượng tham số 
+C. Tham số đầu tiên của danh sách tham số 
+D. Không Câu nào đúng
+ANSWER: A
